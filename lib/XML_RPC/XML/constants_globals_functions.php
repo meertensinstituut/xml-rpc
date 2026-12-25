@@ -668,7 +668,7 @@ function XML_RPC_Server_methodSignature($server, $m)
         $dmap = $server->dmap;
         $sysCall = 0;
     }
-    //  print "<!-- ${methName} -->\n";
+    //  print "<!-- {$methName} -->\n";
     if (isset($dmap[$methName])) {
         if ($dmap[$methName]['signature']) {
             $sigs = array();
