@@ -54,9 +54,9 @@ $GLOBALS['XML_RPC_Server_dmap']['system.describeMethods'] = array(
  * methods, which are already implemented by the PEAR XML-RPC implementation.
  *
  * @link http://xmlrpc-epi.sourceforge.net/specs/rfc.system.describeMethods.php
- * @param obj the XML-RPC server (an XML_RPC_Server object)
- * @param obj an XML_RPC_Message object
- * @return obj a new XML_RPC_Response object
+ * @param $server XML_RPC_Server
+ * @param $m XML_RPC_Message
+ * @return XML_RPC_Response
  */
 function Meertens_XML_RPC_Server_describeMethods($server, $m) {
 

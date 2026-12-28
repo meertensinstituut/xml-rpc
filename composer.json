@@ -9,6 +9,7 @@
   "require": {
     "php": ">=5.6",
     "pear/pear-core-minimal": "^1.10.1",
-    "ext-xml": "*"
+    "ext-xml": "*",
+    "ext-mbstring": "*"
   }
 }
